@@ -1,6 +1,6 @@
 cask "hyperswitcher" do
-  version "2.0.1"
-  sha256 "d333a51880a7584baf9d529eef945d0dc0352de11b713696511dcad798bfc52e"
+  version "2.0.2"
+  sha256 "2b768a36fa807be46de60ec532e32ab82a922457067b1c9f217a553b8fe7d103"
 
   url "https://downloads.hyperswitcher.app/releases/HyperSwitcher-#{version}.dmg"
   name "HyperSwitcher"
